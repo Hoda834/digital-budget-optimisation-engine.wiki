@@ -70,12 +70,3 @@ hidden.
   [[FAQ-and-Troubleshooting]]
 
 ---
-
-> 📷 **Screenshots for this page (in order):**
-> 1. **Hero image** — the full results report, scrolled to show the
->    scenario tabs + allocation chart + confidence score in one frame.
->    Width ~1200px, light theme. Drop it right under the title block.
->    Caption: `Results report — Plan A allocation with confidence score and binding constraints.`
-> 2. **Optional secondary** — a wide screenshot of the wizard's Step 5
->    "Review and run" panel with the **Run** button visible. Place it
->    above "Wiki contents" as a visual full-stop. Caption: `Review-and-run step before solving.`
