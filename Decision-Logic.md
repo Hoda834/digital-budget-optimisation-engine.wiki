@@ -1,4 +1,4 @@
-
+## Modelling Choices and Their Rationale
 
 This page consolidates the *why* behind the engine's modelling
 choices. For raw numerics, see [[Calibration-Constants]].
