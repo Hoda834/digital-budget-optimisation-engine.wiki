@@ -62,8 +62,8 @@ hidden.
   [[Wizard-Walkthrough]]
 - **Modules** — [[Module 1 — Objectives]] · [[Module 2 — Platform]] ·
   [[Module 3 — Historical KPIs]] · [[Module 4 — Cost per Unit (CPU)]] ·
-  [[Module 5—LP-Optimiser]] · [[Module 6—Forecasting]] ·
-  [[Module 7—Interpretation]]
+  [[Module 5 — LP Optimiser]] · [[Module 6 — Forecasting]] ·
+  [[Module 7 — Decision Interpretation]]
 - **Data & configuration** — [[CSV-Import-Reference]] ·
   [[KPI-Catalogue]] · [[Calibration-Constants]]
 - **Method & engineering** — [[Decision-Logic]] · [[Contributing]] ·
