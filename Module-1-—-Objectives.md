@@ -1,4 +1,4 @@
-
+## Budget, Currency, Carve‐out, Seasonality
 **File:** `modules/module1.py` · **Result:** `Module1Result`
 
 Module 1 validates the highest-level campaign inputs and stamps them
