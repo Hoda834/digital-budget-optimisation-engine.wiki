@@ -1,4 +1,4 @@
-
+## Selection and Priority Ranks
 **File:** `modules/module2.py`
 
 Module 2 records, for each of the 12 built-in platforms (plus any
