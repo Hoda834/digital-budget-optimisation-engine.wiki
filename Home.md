@@ -60,7 +60,7 @@ hidden.
 
 - **Orientation** — [[Getting-Started]] · [[Architecture]] ·
   [[Wizard-Walkthrough]]
-- **Modules** — [[Module 1—Objectives]] · [[Module 2—Platforms]] ·
+- **Modules** — [[Module 1 — Objectives]] · [[Module 2—Platforms]] ·
   [[Module 3—Historical-KPIs]] · [[Module 4—Cost-per-Unit]] ·
   [[Module 5—LP-Optimiser]] · [[Module 6—Forecasting]] ·
   [[Module 7—Interpretation]]
