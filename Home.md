@@ -7,7 +7,7 @@ that refuses to claim certainty the data can't support.
 
 **Author:** Hoda Rezvanjoo, Independent Researcher · ORCID
 [0009-0006-3882-2669](https://orcid.org/0009-0006-3882-2669)
-**Live demo:** https://digital-budget-optimisation-engine.streamlit.app/
+**Live demo:** https://claro-decision-support.streamlit.app/
 **Source:** https://github.com/Hoda834/digital-budget-optimisation-engine
 **License:** MIT
 **Cite as:** see [`CITATION.cff`](../blob/main/CITATION.cff)
